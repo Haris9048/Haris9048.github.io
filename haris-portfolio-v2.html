@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Haris — Full-Stack &amp; Data Developer</title>
+<meta name="claude:search" content="Dark, modern developer portfolio of Muhammad Haris, a BTech CSE student in Kerala, India. Features GrowthLens (Angular, FastAPI, Gemini), an Amazon Reviews recommendation engine, tech stack, and a content strategy background. Built for internship and junior tech job applications.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=JetBrains+Mono:wght@400;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f2;--bg2:#ecece6;--card:#ffffffcc;--ink:#12141a;--mute:#5b6270;--line:#12141a1f;--a:#0d9488;--b:#6d28d9;--glow:#0d948822;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07090d;--bg2:#0d1117;--card:#11151cb3;--ink:#eef1f6;--mute:#8c95a6;--line:#ffffff1a;--a:#2dd4bf;--b:#a78bfa;--glow:#2dd4bf26}}
+:root[data-theme="dark"]{--bg:#07090d;--bg2:#0d1117;--card:#11151cb3;--ink:#eef1f6;--mute:#8c95a6;--line:#ffffff1a;--a:#2dd4bf;--b:#a78bfa;--glow:#2dd4bf26}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% 5%,var(--glow),transparent 70%),radial-gradient(500px 400px at 5% 40%,#a78bfa1f,transparent 70%),linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);opacity:.9}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.g{background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:700 18px "Space Grotesk",sans-serif}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--mute)}
+.nav ul a:hover{color:var(--ink)}
+.tb{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:15px}
+@media(max-width:640px){.nav ul{display:none}}
+/* hero */
+.hero{padding:84px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:52px}}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 9px #22c55e00}100%{box-shadow:0 0 0 0 #22c55e00}}
+h1{font:700 clamp(44px,8vw,86px)/.98 "Space Grotesk",sans-serif;letter-spacing:-2.5px;margin:22px 0 18px}
+.lead{font-size:18px;color:var(--mute);max-width:560px}
+.lead b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card);transition:.2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.p{background:linear-gradient(100deg,var(--a),var(--b));color:#07090d;border:0}
+.btn.p:hover{box-shadow:0 10px 30px -8px var(--a)}
+/* code card */
+.code{border:1px solid var(--line);background:var(--card);backdrop-filter:blur(10px);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px -30px #0008}
+.code .bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.code .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.code .bar i:nth-child(2){background:#febc2e}.code .bar i:nth-child(3){background:#28c840}
+.code .bar span{margin-left:10px;font-size:12px;color:var(--mute)}
+.code pre{margin:0;padding:20px;font-size:13.5px;line-height:1.75;overflow-x:auto}
+.k{color:var(--b)}.s{color:var(--a)}.c{color:var(--mute)}
+.cur{display:inline-block;width:8px;height:15px;background:var(--a);vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.stats div{padding:22px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:700 30px "Space Grotesk",sans-serif}
+.stats span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* marquee */
+.mq{overflow:hidden;margin:56px 0 0;border-block:1px solid var(--line);padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq div{display:flex;gap:44px;width:max-content;animation:m 32s linear infinite;font-size:14px;color:var(--mute)}
+@keyframes m{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:88px 0 0}
+.eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--a);margin-bottom:10px}
+h2{font:700 clamp(30px,5vw,46px)/1.08 "Space Grotesk",sans-serif;letter-spacing:-1.2px;margin:0 0 36px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.card{border:1px solid var(--line);background:var(--card);backdrop-filter:blur(10px);border-radius:20px;padding:28px;position:relative;overflow:hidden;transition:.25s}
+.card:hover{border-color:var(--a);transform:translateY(-3px)}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at var(--mx,50%) var(--my,0%),var(--glow),transparent 70%);opacity:0;transition:.3s;pointer-events:none}
+.card:hover::after{opacity:1}
+.c6{grid-column:span 6}.c4{grid-column:span 4}.c3{grid-column:span 3}.c2{grid-column:span 2}
+@media(max-width:860px){.c4,.c3,.c2{grid-column:span 6}}
+.badge{font-size:12px;color:var(--a);border:1px solid var(--a);border-radius:99px;padding:2px 10px}
+.card h3{font:700 26px/1.2 "Space Grotesk",sans-serif;margin:14px 0 10px;letter-spacing:-.5px}
+.card p{color:var(--mute);margin:0 0 14px}
+.card ul{margin:0 0 16px;padding-left:18px;color:var(--mute)}
+.card li{margin:5px 0}.card li b{color:var(--ink);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0;font-size:12.5px}
+.flow span{border:1px solid var(--line);background:var(--bg2);border-radius:8px;padding:6px 11px}
+.flow em{color:var(--a);font-style:normal}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--mute)}
+.lnk{font-weight:600;font-size:14px;color:var(--a)}
+.lnk:hover{text-decoration:underline}
+.card.s h3{font-size:19px;margin:10px 0 6px}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.sk .card{padding:22px}
+.sk h4{margin:0 0 12px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mute);font-weight:600}
+/* edge */
+.edge{border-radius:24px;padding:44px;background:linear-gradient(135deg,var(--glow),#a78bfa1f);border:1px solid var(--line)}
+.edge h2{margin-bottom:12px}
+.edge>p{color:var(--mute);max-width:640px;margin:0 0 28px;font-size:17px}
+.eg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.eg div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.eg b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px;margin-bottom:4px}
+.eg span{font-size:14px;color:var(--mute)}
+@media(max-width:600px){.edge{padding:26px}}
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line);margin-left:8px}
+.tl .card{margin-bottom:20px}
+.tl .card::before{content:"";position:absolute;left:-41px;top:34px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 5px var(--glow)}
+.tl .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.tl .when{font-size:13px;color:var(--mute)}
+.tl .org{color:var(--a);font-weight:600;margin:2px 0 12px}
+/* contact */
+.ct{text-align:center;padding:72px 24px;border-radius:28px;border:1px solid var(--line);background:var(--card);margin-bottom:40px}
+.ct h2{margin-bottom:14px}
+.ct p{color:var(--mute);max-width:520px;margin:0 auto 28px;font-size:17px}
+.ct .cta{justify-content:center}
+footer{padding:0 0 56px;text-align:center;font-size:13px;color:var(--mute)}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div,.dot,.cur{animation:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w">
+<a class="logo" href="#top">MH<span class="g">.</span></a>
+<ul><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#stack">Stack</a></li><li><a href="#edge">Edge</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="tb" id="tb" aria-label="Toggle theme">◐</button>
+</div></header>
+
+<main class="w" id="top">
+<div class="hero">
+<div>
+<span class="pill"><i class="dot"></i> Open to internships &amp; junior roles</span>
+<h1>Hi, I’m <span class="g">Haris.</span><br>I build &amp; ship data‑driven products.</h1>
+<p class="lead"><b>Full‑stack and data developer</b> in my 3rd year of BTech CSE. I’ve shipped an AI analytics platform on Angular and FastAPI, and I’m building a recommendation engine over millions of real Amazon reviews. I also bring <b>real startup experience</b> from a software internship and a fast-paced content strategy role, so I deliver on deadlines and think about the person using the product, not just the code.</p>
+<div class="cta">
+<a class="btn p" href="mailto:mharis9048@gmail.com">Email me →</a>
+<a class="btn" href="https://in.linkedin.com/in/muhammad-haris-18948b180">LinkedIn</a>
+<a class="btn" href="https://github.com/Haris9048">GitHub</a>
+</div>
+</div>
+<div class="code rv"><div class="bar"><i></i><i></i><i></i><span class="mono">haris.ts</span></div>
+<pre class="mono"><span class="k">const</span> haris = {
+  <span class="c">role</span>:    <span class="s">"Full-stack + Data"</span>,
+  <span class="c">studying</span>: <span class="s">"BTech CSE, 3rd yr"</span>,
+  <span class="c">based</span>:   <span class="s">"Kerala, India"</span>,
+  <span class="c">stack</span>:   [<span class="s">"Angular"</span>, <span class="s">"FastAPI"</span>,
+            <span class="s">"Python"</span>, <span class="s">"DuckDB"</span>],
+  <span class="c">edge</span>:    <span class="s">"Content strategy"</span>,
+  <span class="c">hiring</span>:  <span class="k">true</span>
+}<span class="cur"></span></pre></div>
+</div>
+
+<div class="stats rv">
+<div><b>2</b><span>flagship projects</span></div>
+<div><b>9</b><span>public repos on GitHub</span></div>
+<div><b>5+</b><span>languages &amp; frameworks</span></div>
+<div><b>Real</b><span>clients &amp; creators, not just tutorials</span></div>
+</div>
+
+<div class="mq mono" aria-hidden="true"><div>
+<span>Angular</span><span>FastAPI</span><span>Python</span><span>DuckDB</span><span>MongoDB</span><span>TypeScript</span><span>SQL</span><span>scikit-learn</span><span>Streamlit</span><span>Gemini API</span><span>Pandas</span><span>Git</span>
+<span>Angular</span><span>FastAPI</span><span>Python</span><span>DuckDB</span><span>MongoDB</span><span>TypeScript</span><span>SQL</span><span>scikit-learn</span><span>Streamlit</span><span>Gemini API</span><span>Pandas</span><span>Git</span>
+</div></div>
+
+<section id="work">
+<div class="eyebrow mono">// selected work</div>
+<h2>Things I’ve <span class="g">built.</span></h2>
+<div class="bento">
+
+<article class="card c4 rv">
+<span class="badge mono">Full-stack · deployed</span>
+<h3>GrowthLens</h3>
+<p>An AI platform that tells creators what is working in their Instagram content, powered by Google Gemini.</p>
+<div class="flow mono"><span>Angular 19</span><em>→</em><span>FastAPI</span><em>→</em><span>MongoDB Atlas</span><em>+</em><span>Gemini</span></div>
+<ul>
+<li><b>Auth:</b> JWT login with a tuned CORS setup across Vercel and Render</li>
+<li><b>Frontend:</b> standalone components and Signals in Angular 19</li>
+<li><b>Reliability:</b> moving video uploads off local disk to external storage</li>
+<li><b>Product thinking:</b> features guided by interviews with real creators</li>
+</ul>
+<a class="lnk" href="https://github.com/Haris9048/ContentAnalyzerAI">View on GitHub →</a>
+</article>
+
+<article class="card c2 rv">
+<span class="badge mono">Data · in progress</span>
+<h3>Product Intelligence Engine</h3>
+<p>Recommendation engine on the Amazon Reviews 2023 dataset, built at real scale.</p>
+<div class="tags"><span>DuckDB</span><span>Parquet</span><span>NLP</span><span>RecSys</span><span>FastAPI</span><span>Streamlit</span></div>
+</article>
+
+<article class="card c6 rv">
+<span class="badge mono">Inside the engine</span>
+<h3>From raw reviews to recommendations</h3>
+<div class="flow mono"><span>Parquet + DuckDB</span><em>→</em><span>SQL analytics</span><em>→</em><span>Sentiment &amp; aspects</span><em>→</em><span>Popularity / content / collaborative / hybrid</span><em>→</em><span>Metrics</span><em>→</em><span>API + dashboard</span></div>
+<p style="margin:0">Includes a DuckDB vs Pandas benchmark, and every claim comes from a measured result, never an estimate.</p>
+</article>
+
+<article class="card s c2 rv"><span class="badge mono">TypeScript</span><h3>Car Marketplace</h3><p>Listing marketplace with a separate frontend app.</p><a class="lnk" href="https://github.com/Haris9048/car-marketplace-frontend">Code →</a></article>
+<article class="card s c2 rv"><span class="badge mono">Python</span><h3>Used Car Manager</h3><p>Role-based access control for a vehicle inventory system.</p><a class="lnk" href="https://github.com/Haris9048/Used-Car-Managment-System">Code →</a></article>
+<article class="card s c2 rv"><span class="badge mono">Mobile</span><h3>Flutter Weather App</h3><p>Cross-platform weather app from my Flutter experiments.</p><a class="lnk" href="https://github.com/Haris9048/FlutterWeatherApp">Code →</a></article>
+</div>
+</section>
+
+<section id="experience">
+<div class="eyebrow mono">// experience</div>
+<h2>Where I’ve <span class="g">worked.</span></h2>
+<div class="tl">
+<article class="card rv">
+<div class="hd"><h3 style="margin:0">Software Engineer Intern</h3><span class="when mono">Jun – Jul 2026</span></div>
+<div class="org">Novaitech · Internship</div>
+<p style="margin:0">Worked hands-on in a software engineering team, applying my full-stack and Python skills to real work under real deadlines.</p>
+</article>
+<article class="card rv">
+<div class="hd"><h3 style="margin:0">Content Strategist</h3><span class="when mono">Jan – Sep 2026</span></div>
+<div class="org">Conspace Group · Freelance</div>
+<ul>
+<li><b>Fast-paced startup:</b> worked inside a high-speed company where content had to ship on tight, recurring deadlines</li>
+<li><b>Strategy and execution:</b> planned and wrote Instagram Reel scripts and LinkedIn content for the founder and team</li>
+<li><b>Data-informed:</b> adjusted hooks and formats based on what reached audiences, including diagnosing reach problems</li>
+<li><b>Balance:</b> delivered all of this while studying full-time for my BTech</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="stack">
+<div class="eyebrow mono">// toolkit</div>
+<h2>What I work <span class="g">with.</span></h2>
+<div class="sk">
+<div class="card rv"><h4 class="mono">Languages</h4><div class="tags"><span>Python</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span><span>C++</span></div></div>
+<div class="card rv"><h4 class="mono">Web</h4><div class="tags"><span>Angular</span><span>FastAPI</span><span>REST</span><span>JWT</span><span>HTML/CSS</span></div></div>
+<div class="card rv"><h4 class="mono">Data &amp; ML</h4><div class="tags"><span>DuckDB</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Parquet</span><span>Plotly</span></div></div>
+<div class="card rv"><h4 class="mono">Tools</h4><div class="tags"><span>Git</span><span>GitHub</span><span>MongoDB Atlas</span><span>Colab</span><span>pytest</span><span>Vercel</span><span>Render</span></div></div>
+</div>
+</section>
+
+<section id="edge">
+<div class="edge rv">
+<div class="eyebrow mono">// the differentiator</div>
+<h2>Engineer who <span class="g">gets the audience.</span></h2>
+<p>I’ve worked in a real, fast-moving startup, shipping on deadlines while managing college at the same time. That pressure and the audience-first mindset show up in how I build.</p>
+<div class="eg">
+<div><b>Product sense</b><span>I start from the user’s problem, which is why GrowthLens began with creator interviews.</span></div>
+<div><b>Clear writing</b><span>Docs, READMEs and explanations that non-engineers can follow.</span></div>
+<div><b>Metrics fluency</b><span>Comfortable with engagement and reach data, which suits analytics products.</span></div>
+<div><b>Startup pace</b><span>Comfortable in a fast, ambiguous environment where work has to ship, not just get discussed.</span></div>
+<div><b>Deadline discipline</b><span>Handled recurring client deliverables alongside a full BTech workload, so I plan well and don’t miss dates.</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="ct rv">
+<div class="eyebrow mono">// let’s talk</div>
+<h2>Looking for a developer who <span class="g">ships and learns fast?</span></h2>
+<p>I’m open to internships and junior roles in full-stack and data. Based in Kerala, and happy to work remotely.</p>
+<div class="cta">
+<a class="btn p" href="mailto:mharis9048@gmail.com">mharis9048@gmail.com</a>
+<a class="btn" href="https://in.linkedin.com/in/muhammad-haris-18948b180">LinkedIn</a>
+<a class="btn" href="https://github.com/Haris9048">GitHub</a>
+</div>
+</div>
+</section>
+</main>
+<footer>© Muhammad Haris · Built with care in Kerala</footer>
+
+<script>
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%3)*80+"ms";io.observe(el)});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+var tb=document.getElementById("tb");
+tb.addEventListener("click",function(){var r=document.documentElement;var dark=r.getAttribute("data-theme")?r.getAttribute("data-theme")==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;r.setAttribute("data-theme",dark?"light":"dark")});
+})();
+</script>
+</body>
+</html>
